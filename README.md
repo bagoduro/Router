@@ -3,6 +3,9 @@ Mega scan porta 80 em router btforce
 
 comandos bestas e fora de contexto para eu entender
 
+
+O arquivo scan.sh você precisa ajustar dentro o caminho da pasta que você colocará os arquivos. O resto é basicamente rodar o scan.sh, definir qual range, porta 80, terminando, exportar os IPs....sair.....e rodar o python3 router.py
+
 ====================================================================
 
 source venv/bin/activate
@@ -25,11 +28,11 @@ sed -i 's|/root/5555/ips37777.txt|./ips37777.txt|g' scan.sh
 
 =================ETAPA 1====================================================
 
-cd ~/Router
-python3 -m venv venv
-source venv/bin/activate
-pip install httpx
-python3 router.py
+cd ~/Router |
+python3 -m venv venv |
+source venv/bin/activate |
+pip install httpx |
+python3 router.py |
 
 grep -E 'open tcp (554|8554)' "$output_file" | awk '{print $4}' > ./ips554.txt
 grep -E 'open tcp (37776|37777|5555|80)' "$output_file" | awk '{print $4}' > ./ips37777.txt
