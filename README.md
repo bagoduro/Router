@@ -1,5 +1,6 @@
 Mega scan porta 80 em router btforce
 
+MUDAR PARA HTTP
 
 comandos bestas e fora de contexto para eu entender
 
